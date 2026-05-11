@@ -28,11 +28,11 @@ function Header() {
             </ul>
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-stretch gap-4 h-full">
             <div className="flex items-center gap-2 text-gray-600 font-medium text-sm">
               <span>140.5k</span>
             </div>
-            <button className="bg-blue-600 h-full hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-md flex items-center gap-2 transition text-base">
+            <button className="bg-blue-600 h-full hover:bg-blue-700 text-white font-semibold px-8 flex items-center gap-2 transition text-base border-l border-gray-200">
               Get Started
               <span>→</span>
             </button>
